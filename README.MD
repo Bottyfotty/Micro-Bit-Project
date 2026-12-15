@@ -1,4 +1,4 @@
----Setup---
+**---Setup---**
 1. Download all files
 2. Change Wifi And SmartIoT Credentials 
 3. Download To Each Micro:Bit
