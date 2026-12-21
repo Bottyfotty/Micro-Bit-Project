@@ -13,3 +13,4 @@ Debug mode is achieved by pressing the B button before the display initialised
 
 # **---Additional Features---**
 1. Pressing A and B will reset the highest Gforce
+![description](https://github.com/Bottyfotty/Micro-Bit-Project/blob/main/MBHITPoster.png?raw=true)
