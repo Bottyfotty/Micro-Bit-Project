@@ -7,3 +7,9 @@
 6. Plug Battery Into Client Micro:bit
 7. Setup Is Complete And Data Should Start Coming Into SmartIoT
 -- If Theres An Issue During Start-Up Reset The Server Microbit And Spam The B Button To Enable Debug Mode
+
+# **---Debug Mode---**
+Debug mode is achieved by pressing the B button before the display initialised
+
+# **---Additional Features---**
+1. Pressing A and B will reset the highest Gforce
